@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Crime due to AI: Deepfakes, Scams and How to Stay Safe</title>
+  <meta name="description" content="A student project on artificial intelligence and the digital crimes it enables: image and video morphing, deepfakes, voice cloning, scams, laws, and steps to protect yourself.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@600&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Main">
+  <div class="wrap">
+    <a href="#top">Home</a>
+    <a href="#intro">What is AI</a>
+    <a href="#history">History</a>
+    <a href="#can-do">What AI can do</a>
+    <a href="#morphing">Morphing</a>
+    <a href="#crimes">AI crimes</a>
+    <a href="#laws">Laws</a>
+    <a href="#prevent">Prevention</a>
+    <a href="#victim">If it happens to you</a>
+    <a href="#future">Future</a>
+    <a href="#creator">About me</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Digital crime due to AI: what it is and how to protect yourself</h1>
+      <p>Artificial intelligence can now copy faces, voices and writing so well that a fake can look real. This website explains how AI works, how criminals misuse it, and the practical steps ordinary people can take to stay safe.</p>
+    </div>
+    <div class="frame" aria-hidden="true">
+      <div class="pair">
+        <div class="face"></div>
+        <div class="face fake"></div>
+      </div>
+      <div class="cap"><span>Original</span><span>Altered</span></div>
+      <p class="stamp">Can you tell which is which?</p>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ INTRO ============ -->
+<section id="intro">
+  <div class="wrap">
+    <h2>Introduction to AI</h2>
+    <p class="lead">Artificial Intelligence (AI) means computer systems that can do tasks which normally need human intelligence, such as understanding language, recognising images, making decisions and creating content.</p>
+
+    <p>Most modern AI is built with <strong>machine learning</strong>. Instead of being given fixed rules, the system studies huge amounts of data and learns patterns from it. <strong>Deep learning</strong> uses many-layered neural networks to learn very complex patterns, like what a human face or voice looks and sounds like.</p>
+
+    <h3>Generative AI</h3>
+    <p>Generative AI is the type that <em>creates</em> new content: text, images, audio and video. It is the technology behind chatbots, AI image tools and voice cloning. It is useful for studying, design and medicine, but the same power makes it easy to create convincing fakes.</p>
+
+    <h3>Why AI is linked to crime</h3>
+    <ul class="plain">
+      <li><strong>Cheap and easy:</strong> fake content that once needed an expert can now be made by a beginner with an app.</li>
+      <li><strong>Realistic:</strong> fakes are often hard to spot by eye or ear.</li>
+      <li><strong>Fast and at scale:</strong> one scammer can send thousands of personalised messages.</li>
+      <li><strong>Hard to trace:</strong> criminals hide behind fake accounts, apps and foreign servers.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ HISTORY ============ -->
+<section id="history">
+  <div class="wrap">
+    <h2>History: how AI was established</h2>
+    <p class="lead">AI is nearly 70 years old as a field of research, but it only became part of everyday life in the last few years.</p>
+
+    <ol class="timeline">
+      <li><span class="year">1950</span>Alan Turing published a paper asking "Can machines think?" and proposed the imitation game, now called the Turing Test.</li>
+      <li><span class="year">1956</span>At a workshop at Dartmouth College, John McCarthy and others launched AI as a research field. McCarthy is credited with the term "artificial intelligence".</li>
+      <li><span class="year">1960s – 1970s</span>Early programs solved simple problems and played games, but computers were too weak. Funding fell during the first "AI winter".</li>
+      <li><span class="year">1980s</span>"Expert systems" were used in business. Interest grew, then dropped again in a second AI winter.</li>
+      <li><span class="year">1997</span>IBM's Deep Blue defeated world chess champion Garry Kasparov.</li>
+      <li><span class="year">2012</span>A deep learning model won the ImageNet image recognition contest by a large margin, starting the modern deep learning boom.</li>
+      <li><span class="year">2014</span>Ian Goodfellow and colleagues introduced Generative Adversarial Networks (GANs), a way to make realistic fake images.</li>
+      <li><span class="year">2017</span>The "Transformer" architecture was introduced, which powers today's language models. The word "deepfake" also appeared online this year.</li>
+      <li><span class="year">2022</span>Public AI image generators and ChatGPT launched, bringing generative AI to millions of people.</li>
+      <li><span class="year">2023 – today</span>AI video, voice cloning and chat tools became cheap and widely available. Governments began issuing advisories and laws about deepfakes and AI misuse.</li>
+    </ol>
+
+    <h3>Past, present and future in short</h3>
+    <div class="grid">
+      <article class="card"><h3>Past</h3><p>Rule-based programs, chess machines and early research. Fakes needed expert skills, long editing time and special software.</p></article>
+      <article class="card"><h3>Present</h3><p>AI chatbots, image, voice and video generators in everyone's phone. Deepfakes, voice-clone scams and AI-written phishing are real and growing problems.</p></article>
+      <article class="card"><h3>Future</h3><p>More realistic real-time fakes, but also better detection, content labels, stronger laws and wider awareness. See the <a href="#future">Future</a> section.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CAN DO ============ -->
+<section id="can-do">
+  <div class="wrap">
+    <h2>What can AI do?</h2>
+    <p class="lead">AI is a tool. The same ability can help people or harm them, depending on who uses it.</p>
+
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Ability</th><th>Good use</th><th>Misuse</th></tr></thead>
+        <tbody>
+          <tr><td>Write text</td><td>Study help, translation, drafting emails</td><td>Convincing phishing messages, fake reviews, fake news</td></tr>
+          <tr><td>Create images</td><td>Art, design, advertising</td><td>Fake photos, fake IDs, morphed pictures</td></tr>
+          <tr><td>Edit and morph faces</td><td>Film effects, photo restoration</td><td>Deepfake abuse, blackmail, impersonation</td></tr>
+          <tr><td>Create video</td><td>Education, film, accessibility</td><td>Fake videos of people saying or doing things they never did</td></tr>
+          <tr><td>Clone voices</td><td>Helping people who lost their voice, audiobooks</td><td>"Family emergency" calls, fake boss calls</td></tr>
+          <tr><td>Recognise faces</td><td>Phone unlock, finding missing people</td><td>Mass surveillance, tracking people without consent</td></tr>
+          <tr><td>Write code</td><td>Faster software development, bug fixing</td><td>Helping low-skill criminals build harmful tools</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MORPHING ============ -->
+<section id="morphing">
+  <div class="wrap">
+    <h2>Image morphing and video morphing</h2>
+    <p class="lead">Morphing means changing or blending pictures or video so that they show something that did not really happen.</p>
+
+    <h3>Image morphing</h3>
+    <p>Traditional morphing blended two images, for example two faces. With AI, a person's face can be placed onto another body, expressions can be changed, clothes can be altered, or a completely new photo of a real person can be generated from a few of their pictures.</p>
+
+    <h3>Video morphing and deepfakes</h3>
+    <p>A <strong>deepfake</strong> is AI-generated or AI-edited media that makes a person appear to say or do something they never did. Common types are:</p>
+    <ul class="plain">
+      <li><strong>Face swap:</strong> one person's face replaces another's in a video.</li>
+      <li><strong>Lip sync:</strong> a real video's mouth movements are changed to match new words.</li>
+      <li><strong>Puppeteering:</strong> a person's face is made to copy the expressions of someone else in real time.</li>
+      <li><strong>Voice cloning:</strong> a voice is copied from a short audio clip.</li>
+      <li><strong>Fully generated video:</strong> an entire clip is created from a text prompt.</li>
+    </ul>
+
+    <h3>How it works (simple version)</h3>
+    <p>Two main techniques are used. <strong>GANs</strong> use two networks that compete: one makes fake images and the other tries to catch them, so the fakes keep improving. <strong>Diffusion models</strong> start from random noise and slowly shape it into a picture or video that matches a description.</p>
+
+    <h3>Possible signs of a fake</h3>
+    <ul class="plain">
+      <li>Odd blinking, stiff face, or expressions that do not match the emotion of the words.</li>
+      <li>Blurry or flickering edges around the face, hair, ears or neck.</li>
+      <li>Strange hands, teeth, jewellery or background details.</li>
+      <li>Lighting or shadows that do not match.</li>
+      <li>Voice with unnatural pauses, flat tone or lip movement that is slightly off.</li>
+      <li>Message that creates panic and demands quick action or money.</li>
+    </ul>
+
+    <div class="note">Fakes keep getting better, so these signs are not a guarantee. The safest habit is to <strong>verify through another channel</strong> before trusting anything important.</div>
+  </div>
+</section>
+
+<!-- ============ CRIMES ============ -->
+<section id="crimes">
+  <div class="wrap">
+    <h2>Digital crimes done with the help of AI</h2>
+    <p class="lead">These are the main ways AI is misused. Most are crimes under laws in India and in many other countries.</p>
+
+    <div class="grid">
+      <article class="card crime">
+        <h3>Deepfake sexual abuse and morphed images</h3>
+        <p class="tag">Harassment, blackmail</p>
+        <p>A person's face is put on explicit images or videos without consent. Victims, especially women and students, may be blackmailed or humiliated. Making or sharing such content is a serious crime.</p>
+      </article>
+
+      <article class="card crime">
+        <h3>Sextortion and blackmail</h3>
+        <p class="tag">Threats for money</p>
+        <p>Criminals create or threaten to share fake or real private images and demand money. The fake image does not have to be real for the harm to be real.</p>
+      </article>
+
+      <article class="card crime">
+        <h3>Voice-cloning scams</h3>
+        <p class="tag">Fake calls</p>
+        <p>A scammer copies a voice from social media and calls a parent, friend or employee pretending to be in trouble, asking for urgent money transfer.</p>
+      </article>
+
+      <article class="card crime">
+        <h3>Deepfake video-call fraud</h3>
+        <p class="tag">Business fraud</p>
+        <p>Criminals appear as a company boss on a video call to order payments. In a well-known 2024 case reported in the news, an employee at a multinational firm in Hong Kong was reportedly tricked into transferring a very large sum this way.</p>
+      </article>
+
+      <article class="card crime">
+        <h3>AI-written phishing</h3>
+        <p class="tag">Fake emails and messages</p>
+        <p>AI writes polished, personalised emails and messages without the spelling mistakes that used to give scams away, in any language.</p>
+      </article>
+
+      <article class="card crime">
+        <h3>Identity theft and KYC fraud</h3>
+        <p class="tag">Fake identity</p>
+        <p>Fake photos, voices or documents are used to open accounts, take loans or bypass face and voice verification.</p>
+      </article>
+
+      <article class="card crime">
+        <h3>Misinformation and fake news</h3>
+        <p class="tag">Public harm</p>
+        <p>Fake videos or audio of leaders, celebrities or officials can spread panic, hatred or political confusion, or damage someone's reputation and cause stock or financial fraud.</p>
+      </article>
+
+      <article class="card crime">
+        <h3>Fake investment and shopping scams</h3>
+        <p class="tag">Money fraud</p>
+        <p>Fake endorsement videos of famous people promoting trading apps, fake shopping sites and AI customer-care chatbots trick people into paying.</p>
+      </article>
+
+      <article class="card crime">
+        <h3>Cyberbullying and impersonation</h3>
+        <p class="tag">Online harm</p>
+        <p>Fake profiles, fake chats and fake audio used to bully or defame classmates, teachers or colleagues.</p>
+      </article>
+
+      <article class="card crime">
+        <h3>Helping other cybercrime</h3>
+        <p class="tag">Misuse of AI tools</p>
+        <p>Criminals may use AI to automate scams or to help write harmful software. Reputable AI companies add safeguards to block this, but abuse still happens.</p>
+      </article>
+    </div>
+
+    <h3>Why the scale matters</h3>
+    <p>India's national cybercrime helpline 1930 receives a very large number of calls every year, and officials have been working to upgrade it. Not all cases involve AI, but AI makes scams more believable and easier to run, so awareness matters for everyone.</p>
+  </div>
+</section>
+
+<!-- ============ LAWS ============ -->
+<section id="laws">
+  <div class="wrap">
+    <h2>Laws and legal action</h2>
+    <p class="lead">There may not be one single "AI crime law", but existing laws already cover many AI misuse cases. Laws are changing quickly, so always check current rules.</p>
+
+    <h3>In India</h3>
+    <ul class="plain">
+      <li><strong>Information Technology Act, 2000:</strong> covers identity theft (Section 66C), cheating by pretending to be someone else using a computer (Section 66D), violation of privacy (Section 66E), and publishing obscene or sexually explicit material (Sections 67 and 67A).</li>
+      <li><strong>Bharatiya Nyaya Sanhita, 2023:</strong> covers offences such as cheating, forgery, defamation, extortion, and offences against women.</li>
+      <li><strong>POCSO Act:</strong> strictly punishes sexual content involving children, including edited or fake content.</li>
+      <li><strong>Digital Personal Data Protection Act, 2023:</strong> protects personal data and controls how it can be used.</li>
+      <li><strong>Government advisories:</strong> the Ministry of Electronics and IT has told social media platforms to act against deepfakes and to remove reported content quickly. Rules about labelling AI-generated content have been proposed and updated, so check the latest version.</li>
+      <li><strong>Courts:</strong> Indian courts have started giving relief in cases where a person's face or voice was used without consent.</li>
+    </ul>
+
+    <h3>Around the world</h3>
+    <ul class="plain">
+      <li>The <strong>European Union's AI Act</strong> sets rules for AI systems and requires clear labelling of AI-generated or manipulated content in many cases.</li>
+      <li>The <strong>United States</strong> passed a federal law (the TAKE IT DOWN Act, 2025) requiring platforms to remove non-consensual intimate images, including AI-generated ones, and many states have their own deepfake laws.</li>
+    </ul>
+
+    <div class="note red"><strong>Warning for students:</strong> creating or forwarding a morphed or deepfake image "as a joke" can lead to police cases, suspension from college and a criminal record. Never do it, and never forward such content.</div>
+  </div>
+</section>
+
+<!-- ============ PREVENTION ============ -->
+<section id="prevent">
+  <div class="wrap">
+    <h2>How to prevent AI crimes: steps to secure ourselves</h2>
+    <p class="lead">You cannot stop every fake from existing, but you can make yourself a much harder target.</p>
+
+    <h3>Protect your own photos, voice and data</h3>
+    <ol class="steps">
+      <li><strong>Make accounts private.</strong> Set Instagram, Facebook and similar accounts to private and accept only people you know.</li>
+      <li><strong>Think before posting.</strong> High-quality face photos, long videos of you speaking and voice notes are what criminals use to make clones. Post less of them publicly.</li>
+      <li><strong>Use strong, unique passwords</strong> and a password manager. Turn on <strong>two-factor authentication (2FA)</strong> on email, social media and banking. Passkeys are even better where available.</li>
+      <li><strong>Never share OTPs, PINs or passwords</strong> with anyone, even if the caller sounds like a family member, bank or police.</li>
+      <li><strong>Keep apps and phone updated</strong> and install apps only from official stores. Avoid unknown "photo editing" or "AI face" apps that ask for lots of permissions.</li>
+      <li><strong>Check privacy settings and app permissions</strong> for camera, microphone, gallery and contacts.</li>
+      <li><strong>Be careful with public Wi-Fi</strong> and do not do banking on it.</li>
+    </ol>
+
+    <h3>Verify before you trust</h3>
+    <ol class="steps">
+      <li><strong>Pause when you feel panic or urgency.</strong> Scammers want you to act before you think.</li>
+      <li><strong>Call back on a number you already know</strong> if someone asks for money or information, even if the voice or video looks like someone you know.</li>
+      <li><strong>Agree on a family "safe word"</strong> that only close family knows, to confirm identity in an emergency call.</li>
+      <li><strong>Confirm money requests through a second channel</strong>. Companies should require two-person approval for large payments.</li>
+      <li><strong>Check the source of viral videos and news</strong> using trusted news sites and fact-checking websites before sharing.</li>
+      <li><strong>Search images and videos.</strong> A reverse image search can show whether a photo is old or edited.</li>
+      <li><strong>Do not click unknown links</strong> or open attachments, even if the message looks perfect.</li>
+    </ol>
+
+    <h3>Be a responsible user</h3>
+    <ol class="steps">
+      <li><strong>Never create or forward morphed, fake or private images</strong> of anyone.</li>
+      <li><strong>Get consent</strong> before using someone's face or voice in any AI tool.</li>
+      <li><strong>Report fake accounts and harmful content</strong> on the platform and to the cyber police.</li>
+      <li><strong>Talk to children and elders.</strong> Teach them about scams, fake calls and what to do if they feel scared. Make sure they know they will not be blamed.</li>
+    </ol>
+
+    <h3>What organisations, platforms and governments should do</h3>
+    <ul class="plain">
+      <li>Use multi-step approval for payments and verify identity on video calls using a second channel.</li>
+      <li>Add content labels and invisible watermarks to AI-generated media, and use detection tools.</li>
+      <li>Remove reported deepfakes quickly and act against repeat offenders.</li>
+      <li>Train employees and students regularly on social engineering and deepfakes.</li>
+      <li>Strengthen laws, cyber police and fast reporting systems.</li>
+      <li>Build safeguards into AI products so they refuse harmful requests.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ VICTIM ============ -->
+<section id="victim">
+  <div class="wrap">
+    <h2>What to do if you become a victim</h2>
+    <p class="lead">It is never your fault. Act quickly and get help from someone you trust.</p>
+
+    <div class="help">
+      <div><strong>1930</strong>National Cyber Crime Helpline in India. Free, for reporting cyber fraud.</div>
+      <div><strong>cybercrime.gov.in</strong>National Cyber Crime Reporting Portal. Use it to file a complaint online.</div>
+      <div><strong>cybercrime.haryana.gov.in</strong>Haryana Police cybercrime portal for people in Haryana.</div>
+    </div>
+
+    <ol class="steps">
+      <li><strong>Stay calm. Do not pay</strong> blackmailers. Paying usually leads to more demands.</li>
+      <li><strong>Save the evidence:</strong> take screenshots, save links, usernames, phone numbers, chats and transaction details. Do not delete them.</li>
+      <li><strong>If money was lost,</strong> call your bank immediately to block the card, UPI or account, then call <strong>1930</strong>. The first hour matters.</li>
+      <li><strong>Report to the platform</strong> to get the fake content, account or video removed.</li>
+      <li><strong>File a complaint</strong> at <a href="https://cybercrime.gov.in" target="_blank" rel="noopener">cybercrime.gov.in</a> or at the nearest police station. For fake intimate images, you can also use <a href="https://stopncii.org" target="_blank" rel="noopener">StopNCII.org</a>, a service that helps stop intimate images from spreading online.</li>
+      <li><strong>Secure your accounts:</strong> change passwords, turn on 2FA and log out of unknown devices.</li>
+      <li><strong>Tell a trusted adult, friend or family member</strong> and ask for emotional support. Talk to a counsellor if you feel stressed or anxious.</li>
+    </ol>
+
+    <div class="note green"><strong>Remember:</strong> if you are a student or a minor, tell a parent, teacher or the college authorities. Cases involving children are treated very seriously by law.</div>
+  </div>
+</section>
+
+<!-- ============ FUTURE ============ -->
+<section id="future">
+  <div class="wrap">
+    <h2>Future of AI and digital crime</h2>
+    <p class="lead">Nobody can predict exactly what will happen, but experts commonly expect the trends below.</p>
+
+    <div class="grid">
+      <article class="card"><h3>More realistic fakes</h3><p>Real-time video and voice fakes will get harder to spot by human eye or ear.</p></article>
+      <article class="card"><h3>Smarter scams</h3><p>AI agents may run personalised scams automatically and in many languages.</p></article>
+      <article class="card safe"><h3>Better detection</h3><p>Tools that detect AI content and verify real photos and videos are improving.</p></article>
+      <article class="card safe"><h3>Content provenance</h3><p>Standards that attach "where did this come from" information to images and videos are being developed.</p></article>
+      <article class="card safe"><h3>Stronger laws</h3><p>More countries are making rules on deepfakes, AI labelling and platform duties.</p></article>
+      <article class="card safe"><h3>Digital literacy</h3><p>Schools and colleges are adding AI awareness. A well-informed user is the best defence.</p></article>
+    </div>
+
+    <p style="margin-top:20px">The future is a race between misuse and protection. Technology, law and awareness must all work together.</p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <h2>Quick questions</h2>
+
+    <details>
+      <summary>Is all AI bad?</summary>
+      <p>No. AI helps in medicine, education, farming, accessibility and many other areas. The problem is misuse, not the technology itself.</p>
+    </details>
+    <details>
+      <summary>Can a deepfake be detected for sure?</summary>
+      <p>Not always. Detection tools help but are not perfect. Checking the source and verifying through another channel is more reliable than relying only on how it looks.</p>
+    </details>
+    <details>
+      <summary>Is it illegal to make a deepfake?</summary>
+      <p>It depends on the purpose. Using someone's face or voice to cheat, harass, defame or create sexual content without consent can be a crime. Creative or consented uses can be legal, but you should always be careful and honest about it.</p>
+    </details>
+    <details>
+      <summary>Someone sent me a morphed photo of a friend. What should I do?</summary>
+      <p>Do not forward it. Save evidence if needed, tell your friend privately, report it on the platform, and tell a trusted adult or the college authorities.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ CREATOR ============ -->
+<section id="creator">
+  <div class="wrap">
+    <h2>About the creator</h2>
+    <div class="about-card">
+      <h3 style="margin-top:0">Sahil</h3>
+      <p>I made this website as my training project to spread awareness about how AI is misused in digital crime and how everyone can stay safe. I am a B.Tech Computer Science and Engineering student who also enjoys video editing.</p>
+      <dl>
+        <dt>Name</dt><dd>Sahil</dd>
+        <dt>From</dt><dd>Haryana</dd>
+        <dt>Course</dt><dd>B.Tech CSE</dd>
+        <dt>Section</dt><dd>3G2</dd>
+        <dt>University Roll No.</dt><dd>2554941</dd>
+        <dt>College</dt><dd>Chandigarh Engineering College, CGC Landran, Mohali</dd>
+        <dt>Project</dt><dd>Training project: static website built with HTML and CSS</dd>
+        <dt>Other skills</dt><dd>Video editing: cinematic videos and reels (Premiere Pro, CapCut, VN)</dd>
+      </dl>
+
+      <h3>See my editing work</h3>
+      <p>If you want to explore my past website where I showcase my video editing skills, tap below to see my work.</p>
+      <a class="btn" href="https://sahilverma34.github.io/myportfolio/" target="_blank" rel="noopener">Visit my portfolio website</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Made by Sahil, B.Tech CSE (Section 3G2), Chandigarh Engineering College, CGC Landran, Mohali. Training project, 2026.</p>
+    <p>This site is for education and awareness only. It is not legal advice. Laws, helpline details and technology change over time, so please check official sources such as cybercrime.gov.in.</p>
+  </div>
+</footer>
+
+</body>
+</html>
